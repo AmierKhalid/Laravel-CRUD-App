@@ -1,0 +1,12 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+/* Add custom styles for inputs */
+@layer components {
+  input[type="text"], 
+  input[type="number"],
+  input[type="email"],
+  select,
+  textarea {
+    @apply border-gray-300 rounded-md shadow-sm;
+  }
+}
